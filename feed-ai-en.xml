@@ -19,6 +19,30 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Episode 20 | 240% More Code, 30% More Software</title>
+      <link>https://www.gold-q.com/audio/ai-20-en.mp3</link>
+      <description>Episode 20 | 240% More Code, 30% More Software. Submissions rose 240%, but actual releases rose only 30% — code went up, software did not. This episode covers two papers: across 655 firms and 720,000 engineers, lines of code rose 44% while resolved requirements rose just 13.7%; three generations of tools went 30% to 240% and decayed to 30% along the submit–project–release chain, with review as the bottleneck — plus three management takeaways: move measurement to the end of the chain. Adapted from the column article &quot;More Code, No More Software: The Bottleneck Is Review&quot;.</description>
+      <pubDate>Fri, 04 Dec 2026 14:07:56 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-20-en.mp3" length="7141869" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep20</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep20.jpg"/>
+      <itunes:duration>893</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 19 | The Market Priced AI Before It Arrived</title>
+      <link>https://www.gold-q.com/audio/ai-19-en.mp3</link>
+      <description>Episode 19 | The Market Priced AI Before It Arrived. Through the software engineering channel alone, AI lifted expected productivity permanently by 32.6% and the GDP level by 3.6% — nearly 6.5% counting R&amp;D spillovers. This episode covers NBER Working Paper 35793: how stock prices price expectations, why task-level speedups of 21%–56% decay along the chain, and three management takeaways — stop grading AI by lines of code. Adapted from the column article &quot;The Macroeconomic Effect of AI: Sizing the Software Engineering Channel&quot;.</description>
+      <pubDate>Fri, 04 Dec 2026 14:07:56 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-19-en.mp3" length="6671277" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep19</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep19.jpg"/>
+      <itunes:duration>834</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Episode 18 | The 25% Pilot and the 1% Economy</title>
       <link>https://www.gold-q.com/audio/ai-18-en.mp3</link>
       <description>Episode 18 | The 25% Pilot and the 1% Economy. Customer service agents using an AI assistant handled 25% more cases in three months, while output per person across 38 OECD countries rose only about 1%. This episode covers IMF Working Paper WP/26/204: doubling AI patents is linked to 0.6%–0.9% higher labor productivity, 0.8%–1.2% realized, a long-run ceiling of about 3.8% — and where the gains land: time and talent structure, plus three management takeaways — ask how far it has diffused first. Adapted from the column article &quot;AI and Aggregate Labor Productivity: Evidence from Patent Data&quot;.</description>

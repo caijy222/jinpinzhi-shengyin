@@ -17,6 +17,26 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>AI专栏第20期｜240%变30%：软件去哪了</title>
+      <description>AI专栏第20期｜240%变30%：软件去哪了。提交数涨了 240%，实际发布只涨 30%——代码涨了，软件没涨。本期讲两篇论文的证据：655 家公司、72 万名工程师，代码行数涨 44%、需求解决数只涨 13.7%；三代工具从 30% 到 240%，沿“提交—项目—发布”衰减到 30%，瓶颈在评审，以及三条管理启示——考核移到链条末端。改编自专栏文章《代码涨了，软件没涨：瓶颈在评审》。</description>
+      <pubDate>Fri, 04 Dec 2026 14:07:56 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-20.mp3" length="7101549" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep20</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep20.jpg"/>
+      <itunes:duration>14:48</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>AI专栏第19期｜32.6%：市场先替你算了账</title>
+      <description>AI专栏第19期｜32.6%：市场先替你算了账。单是软件工程一个渠道，AI 就让市场预期中的生产率永久性提高 32.6%，GDP 水平提升 3.6%，算上研发传导接近 6.5%。本期讲 NBER 工作论文 35793 的测算方法：股价是预期的投票机，任务级提速 21%–56% 沿链条层层衰减，以及三条管理启示——别再拿代码量当 AI 的成绩单。改编自专栏文章《AI 的宏观经济效应：测算软件工程渠道》。</description>
+      <pubDate>Fri, 04 Dec 2026 14:07:56 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-19.mp3" length="6912237" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep19</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep19.jpg"/>
+      <itunes:duration>14:24</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>AI专栏第18期｜25%对1%：试点赢了，公司没赢</title>
       <description>AI专栏第18期｜25%对1%：试点赢了，公司没赢。客服用上 AI 助手三个月处理量涨了 25%，38 个 OECD 国家人均产出只多了 1% 上下。本期讲 IMF 工作论文 WP/26/204 的专利数据证据：AI 专利翻倍对应劳动生产率提高 0.6%–0.9%、已兑现 0.8%–1.2%、长期上限约 3.8%，以及红利落在时间与人才结构里、三条管理启示——先问扩散到哪了。改编自专栏文章《人工智能与总劳动生产率：来自专利数据的证据》。</description>
       <pubDate>Thu, 03 Dec 2026 12:52:18 +0800</pubDate>
