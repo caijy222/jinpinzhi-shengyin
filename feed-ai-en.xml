@@ -19,6 +19,30 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Episode 22 | Down 10%, Then It Stopped</title>
+      <link>https://www.gold-q.com/audio/ai-22-en.mp3</link>
+      <description>Episode 22 | Down 10%, Then It Stopped. As AI gets stronger, should hiring in AI-exposed jobs just keep falling? Over 700 million job postings say: it fell about ten percent — and then it stopped. This episode covers the IMF working paper's global evidence: hiring in high-exposure occupations fell about 6% on average, peaked near minus 10% and settled around minus 8%; high-exposure, low-complementarity roles fell 9.51%, high-exposure, high-complementarity roles fell only 4.69%, and low-exposure, high-complementarity roles actually rose 2.40% — plus three management implications: plan by task, not by job. Adapted from the column article &quot;How Does Labor Demand Change as AI Gets Stronger? New Global Evidence&quot;.</description>
+      <pubDate>Sat, 05 Dec 2026 13:37:23 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-22-en.mp3" length="7121517" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep22</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep22.jpg"/>
+      <itunes:duration>890</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 21 | Why Good Employees Override Good AI</title>
+      <link>https://www.gold-q.com/audio/ai-21-en.mp3</link>
+      <description>Episode 21 | Why Good Employees Override Good AI. A global bank let AI handle routine credit decisions on its own — faster, fewer errors — yet six months later most files still went through human review. This episode covers the HBR cover story: across three waves of decision automation, the performance gap was largest exactly where loan officers had the strongest incentive to keep their discretion; airline revenue management and UPS ORION show how reconfiguring accountability makes following the system defensible — plus four governance questions and three supporting mechanisms. The last mile of AI adoption is in the accountability table. Adapted from the column article &quot;Why the Best Employees Overturn an AI System That Works&quot;.</description>
+      <pubDate>Sat, 05 Dec 2026 13:37:23 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-21-en.mp3" length="7095789" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep21</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep21.jpg"/>
+      <itunes:duration>887</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Episode 20 | 240% More Code, 30% More Software</title>
       <link>https://www.gold-q.com/audio/ai-20-en.mp3</link>
       <description>Episode 20 | 240% More Code, 30% More Software. Submissions rose 240%, but actual releases rose only 30% — code went up, software did not. This episode covers two papers: across 655 firms and 720,000 engineers, lines of code rose 44% while resolved requirements rose just 13.7%; three generations of tools went 30% to 240% and decayed to 30% along the submit–project–release chain, with review as the bottleneck — plus three management takeaways: move measurement to the end of the chain. Adapted from the column article &quot;More Code, No More Software: The Bottleneck Is Review&quot;.</description>
