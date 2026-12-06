@@ -19,6 +19,30 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Episode 24 | Managing Five Agents Is Harder Than Doing It Yourself</title>
+      <link>https://www.gold-q.com/audio/ai-24-en.mp3</link>
+      <description>Episode 24 | Managing Five Agents Is Harder Than Doing It Yourself. In ten months, the way work gets done flipped: Codex went from under 10% of ordinary OpenAI employees' AI output in August 2025 to 99.8% by June 2026. This episode covers the MIT Initiative on the Digital Economy's evidence: legal output rose 13x, research output more than 50x, every function at least 10x; 28.6% of employees manage five or more agents at once — plus three risks and three lessons: redesign roles around delegate, supervise, review, and integrate, and scale review capacity with output. Adapted from the column article &quot;From Doing It Yourself to Managing Five Agents: The Work Revolution Inside OpenAI&quot;.</description>
+      <pubDate>Sun, 06 Dec 2026 12:24:11 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-24-en.mp3" length="6513645" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep24</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep24.jpg"/>
+      <itunes:duration>814</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 23 | The Winner Isn't the Best Model — It's the Fastest Switcher</title>
+      <link>https://www.gold-q.com/audio/ai-23-en.mp3</link>
+      <description>Episode 23 | The Winner Isn't the Best Model — It's the Fastest Switcher. Global AI spending is expected to hit 2.7 trillion dollars in 2026, up nearly fifty percent — yet only 25.9% of companies surveyed have made multi-year strategic AI investments, and 68.7% are still in annual projects or proof-of-concept pilots. This episode covers the evidence from Red Hat's survey, Epoch AI, Flexera, and McKinsey: the one clear thing customers ask for is more flexibility — any model, any accelerator, any cloud, any agent; inference costs have fallen about 47% per quarter since 2023, to one-thirteenth within a year; 73% of organizations run hybrid environments — plus three management lessons: write optionality into selection criteria and hand token costs to the business side. Adapted from the column article &quot;模型越强，企业越焦虑：赢家比的不是模型，是换模型的能力&quot;.</description>
+      <pubDate>Sun, 06 Dec 2026 12:24:11 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-23-en.mp3" length="6327981" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep23</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep23.jpg"/>
+      <itunes:duration>791</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Episode 22 | Down 10%, Then It Stopped</title>
       <link>https://www.gold-q.com/audio/ai-22-en.mp3</link>
       <description>Episode 22 | Down 10%, Then It Stopped. As AI gets stronger, should hiring in AI-exposed jobs just keep falling? Over 700 million job postings say: it fell about ten percent — and then it stopped. This episode covers the IMF working paper's global evidence: hiring in high-exposure occupations fell about 6% on average, peaked near minus 10% and settled around minus 8%; high-exposure, low-complementarity roles fell 9.51%, high-exposure, high-complementarity roles fell only 4.69%, and low-exposure, high-complementarity roles actually rose 2.40% — plus three management implications: plan by task, not by job. Adapted from the column article &quot;How Does Labor Demand Change as AI Gets Stronger? New Global Evidence&quot;.</description>
