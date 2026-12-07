@@ -19,6 +19,30 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Episode 26 | 95% Had an Incident — Only 15% Have a Circuit Breaker</title>
+      <link>https://www.gold-q.com/audio/ai-26-en.mp3</link>
+      <description>Episode 26 | 95% Had an Incident — Only 15% Have a Circuit Breaker. Ninety-five percent of organizations had an agent incident in the past year, yet only 15% have an automatic circuit breaker. This episode covers Gartner's London survey of 298 infrastructure and operations leaders: 57% admit weak governance, 55% say existing IT risk tools are completely outdated, yet 70% believe their agents stay inside safe boundaries — plus the seven pillars, three lines of defense, and three management implications: install the circuit breaker, the inventory, and the sign-off before scaling. Adapted from the column article &quot;95% Had an Incident, Only 15% Installed a Circuit Breaker: Three Lines of Defense for Agent Governance&quot;.</description>
+      <pubDate>Mon, 07 Dec 2026 12:52:08 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-26-en.mp3" length="6556269" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep26</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep26.jpg"/>
+      <itunes:duration>819</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 25 | 71% Adopted AI, Only 4% Can't Live Without It</title>
+      <link>https://www.gold-q.com/audio/ai-25-en.mp3</link>
+      <description>Episode 25 | 71% Adopted AI, Only 4% Can't Live Without It. Seventy-one percent of companies have deployed AI at scale, but only four percent say they can't live without it — a 67-point gap. This episode covers the Deloitte Asia Pacific CEO AI leadership report: the deployment funnel runs 71%, 53%, 14%, four percent, with compounders at just seven percent and amplifiers at 26 percent; China deploys at 78 percent — plus three management implications: move the budget anchor from tool to asset, run a three-dimension checkup, and go deep on one core process first. Adapted from the column article &quot;71% Adopted AI, Only 4% Can't Live Without It: Originality Is the Dividing Line&quot;.</description>
+      <pubDate>Mon, 07 Dec 2026 12:52:08 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-25-en.mp3" length="7176813" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep25</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep25.jpg"/>
+      <itunes:duration>897</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Episode 24 | Managing Five Agents Is Harder Than Doing It Yourself</title>
       <link>https://www.gold-q.com/audio/ai-24-en.mp3</link>
       <description>Episode 24 | Managing Five Agents Is Harder Than Doing It Yourself. In ten months, the way work gets done flipped: Codex went from under 10% of ordinary OpenAI employees' AI output in August 2025 to 99.8% by June 2026. This episode covers the MIT Initiative on the Digital Economy's evidence: legal output rose 13x, research output more than 50x, every function at least 10x; 28.6% of employees manage five or more agents at once — plus three risks and three lessons: redesign roles around delegate, supervise, review, and integrate, and scale review capacity with output. Adapted from the column article &quot;From Doing It Yourself to Managing Five Agents: The Work Revolution Inside OpenAI&quot;.</description>
