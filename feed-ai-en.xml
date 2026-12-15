@@ -19,6 +19,30 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Episode 41 | 90% Use AI, 6% Profit</title>
+      <link>https://www.gold-q.com/audio/ai-41-en.mp3</link>
+      <description>Episode 41 | 90% Use AI, 6% Profit. About 90% of companies use AI in at least one function, yet only about 6% of high performers attribute 5% or more of operating earnings to it — the missing 84% is blocked by organization and operations, not technology. This episode unpacks McKinsey Inside the Strategy Room episode 331: activity metrics are not business value, 15% faster support and 26% faster coding do not replicate company-wide, and high performers redesign end-to-end workflows about three times as often; plus three lessons — change the ruler, redesign one end-to-end line, run transformation as organizational change. Figures are approximations; no sample or method disclosed. Adapted from the column article on why only 6% truly make money from AI.</description>
+      <pubDate>Tue, 15 Dec 2026 13:38:15 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-41-en.mp3" length="7049517" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep41</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep41.jpg"/>
+      <itunes:duration>881</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 42 | Cheaper Tokens, Quadrupled Bills</title>
+      <link>https://www.gold-q.com/audio/ai-42-en.mp3</link>
+      <description>Episode 42 | Cheaper Tokens, Quadrupled Bills. Model unit prices keep falling, yet enterprise AI bills can nearly quadruple. This episode unpacks the McKinsey podcast warning: usage-based billing plus multi-round agents reveal consumption masked during pilots; three black holes — mismatched compute, unguarded access, below-deck costs; and three implications — return AI budget and returns to the business, build tiered routing plus budget guardrails, approve projects on full net benefit. &quot;Can nearly quadruple&quot; is an episode judgment with no statistical basis given. Adapted from the column article on falling AI unit prices and quadrupling enterprise bills.</description>
+      <pubDate>Tue, 15 Dec 2026 13:38:15 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-42-en.mp3" length="7134381" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep42</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep42.jpg"/>
+      <itunes:duration>892</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Episode 39 | 7,500 Agents, Organization Decides</title>
       <link>https://www.gold-q.com/audio/ai-39-en.mp3</link>
       <description>Episode 39 | 7,500 Agents, Organization Decides. Seven thousand five hundred agents, two point nine million runs, R&amp;D productivity up thirteen percent, delivery attainment ninety-nine percent — yet NIO chief executive William Li says using AI tools alone is not enough. This episode covers NIO AI-native operating model: agents as digital employees on the smallest operating unit, judged by hard operating indicators, with structure, process, and decision mechanisms changed together; plus three takeaways — draw the operating unit before counting agents, judge by hard indicators not usage, and change all three layers with accountability ready on launch day. Efficiency figures are NIO-disclosed and not third-party verified. Adapted from the column article on NIO agents and organization.</description>
