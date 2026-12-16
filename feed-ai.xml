@@ -17,6 +17,26 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>AI专栏第43期｜工具进了，组织没变？</title>
+      <description>AI专栏第43期｜工具进了，组织没变？90%的技术领导者已把AI用起来，岗位重构基本建立的只有10%。本期讲埃森哲与剑桥TRACE Lab研究：AI落地的断层不在技术，在岗位；智能体是新型劳动力，有成本、有失效模式、无法担责，每一支智能体背后必须站着一个具名的人；三步法重构、再分配、再核算与Human API责任接口；以及三条管理启示——先重构一个岗位再推广一类工具、把Human API写进岗位设计、给学习时间立法。新加坡样本与案例边界已注明。改编自专栏文章《工具进了组织，组织没变：人机混合 workforce 的管家之道》。</description>
+      <pubDate>Wed, 16 Dec 2026 13:28:15 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-43.mp3" length="7163373" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep43</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep43.jpg"/>
+      <itunes:duration>14:55</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>AI专栏第44期｜60亿，算出来的？</title>
+      <description>AI专栏第44期｜60亿，算出来的？蔚来说AI原生组织一年能多赚60亿元，背后是一张可复算的表：5%效率提升假设乘约1200亿元营收推算基数，9896座换电站每一座都算投资回报。本期讲价值不在数字大、而在假设公开事后可证伪；品牌价值折算未披露是ROI表最大的口径风险；测算的真实权力看否决权、完整性看机会成本；以及三条管理启示——先立测算规则再谈投入规模、把假设写下来接受事后检验、让测算拥有否决权也让否决付出代价。单方口径与未验证边界已注明。改编自专栏文章《60亿是怎么算出来的？蔚来换电站的ROI表里藏着AI的账本》。</description>
+      <pubDate>Wed, 16 Dec 2026 13:28:15 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-44.mp3" length="6168621" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep44</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep44.jpg"/>
+      <itunes:duration>12:51</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>AI专栏第41期｜90%在用，6%赚钱？</title>
       <description>AI专栏第41期｜90%在用，6%赚钱？约90%的企业已在至少一个业务职能引入AI，只有约6%的高绩效企业能把5%及以上息税前利润明确归因于AI，中间消失的84%卡在组织与运营缺口。本期讲麦肯锡战略播客第331期的讨论：活跃度指标不是经营价值，客服提速15%、编码提速26%复制不到全公司，高绩效企业重设计端到端工作流的概率约为普通企业3倍；以及三条管理启示——换衡量标准、先重构一条端到端业务线、把转型当组织变革立项。数字均为约数，原文未披露样本与方法。改编自专栏文章《90%的企业都用上了AI，为什么只有6%真正赚到了钱？》。</description>
       <pubDate>Tue, 15 Dec 2026 13:38:15 +0800</pubDate>
@@ -350,10 +370,10 @@
       <title>AI专栏第9期｜客户有了AI，你还值多少钱？</title>
       <description>AI专栏第9期｜客户有了AI，你还值多少钱？你的下一个竞争对手，可能不是同行，而是客户自己的 AI。房地产投资公司阿尔图拉斯资本用上生成式 AI 后收回租赁法律工作，省下数十万美元外部支出，拖上数周的租赁流程也被压缩。本期讲成本、便利、信任三条竞争方向，以及三条启示。改编自专栏文章《如何与你客户的 AI 竞争》.</description>
       <pubDate>Sun, 29 Nov 2026 12:41:30 +0800</pubDate>
-      <enclosure url="https://www.gold-q.com/audio/ai-09.mp3" length="7235757" type="audio/mpeg"/>
+      <enclosure url="https://www.gold-q.com/audio/ai-09.mp3" length="7654125" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-ep09</guid>
       <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep09.jpg"/>
-      <itunes:duration>15:04</itunes:duration>
+      <itunes:duration>15:57</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
