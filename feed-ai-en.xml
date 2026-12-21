@@ -19,6 +19,30 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Episode 54 | 95% Crashed, 15% Have Brakes</title>
+      <link>https://www.gold-q.com/audio/ai-54-en.mp3</link>
+      <description>Episode 54 | 95% Crashed, 15% Have Brakes. In the past year 95% of organizations had an agent incident, 57% a runaway event and 55% a business-process disruption, yet only 15% have an automatic brake (Gartner survey of 298 infrastructure and operations leaders; the 2028 40% figure is a projection, and the 70% figure needs verification). The faster AI runs, the more you need the power to stop it: brakes exist so you dare to go fast. Authorization boundaries, demonstrable diligence and an executable stop form the governance case. Adapted from the column article on incidents and brakes.</description>
+      <pubDate>Mon, 21 Dec 2026 13:00:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-54-en.mp3" length="6184557" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep54</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep54.jpg"/>
+      <itunes:duration>773</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 53 | Keep Some Friction</title>
+      <link>https://www.gold-q.com/audio/ai-53-en.mp3</link>
+      <description>Episode 53 | Keep Some Friction. On a hard question, people willing to say &quot;I do not know&quot; fell from 44% to 3% once AI was in hand — on questions the model almost always gets wrong. This episode itemizes the hidden costs of AI adoption: suppressed questioning, judgment debt, the competence penalty and hidden tax, narrower idea breadth, and middle managers patching the system. The agenda is not eliminating friction but redesigning where it sits: remove friction that wastes time, keep friction that builds capability — think first, then ask AI. Plus a friction list to attach to any rollout plan. Adapted from the column article on friction worth keeping.</description>
+      <pubDate>Mon, 21 Dec 2026 12:55:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-53-en.mp3" length="6456813" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep53</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep53.jpg"/>
+      <itunes:duration>807</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Episode 52 | Write &quot;Good&quot; Before Launch</title>
       <link>https://www.gold-q.com/audio/ai-52-en.mp3</link>
       <description>Episode 52 | Write &quot;Good&quot; Before Launch. Air Canada paid 812.02 Canadian dollars for one wrong chatbot answer, because the chatbot is part of the website; Klarna handled 2.3 million conversations in its first month, equal to 700 full-time agents, then rehired humans fifteen months later — same system, different standard, opposite conclusion. Write down what &quot;good&quot; means before launch: the business writes the acceptance standard before procurement, the five-step evaluation flywheel is a minimum guarantee not quality proof, and every agent sentence is a company statement with a named owner in procedures. Plus seven pre-launch questions. Adapted from the column article on Klarna, Air Canada, and defining good before agents launch.</description>

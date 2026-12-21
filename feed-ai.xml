@@ -17,6 +17,26 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>AI专栏第54期｜95%出过事，15%装刹车</title>
+      <description>AI专栏第54期｜95%出过事，15%装刹车。过去一年95%的组织出过智能体事故，经历失控事件的占57%、遭遇业务流程中断的占55%，装了自动刹车的只有15%（Gartner对298位基础设施与运维负责人的调查；2028年40%为推断非实测，70%一数口径待核实）。本期讲AI跑得越快，叫停的能力越不能缺席：装刹车不是为了慢，是为了敢快；授权边界、可证明的尽责与可执行的叫停构成治理三重论证。改编自专栏文章《95% 的组织已经出过事，只有 15% 装了刹车》。</description>
+      <pubDate>Mon, 21 Dec 2026 13:00:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-54.mp3" length="6707373" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep54</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep54.jpg"/>
+      <itunes:duration>13:58</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>AI专栏第53期｜44%跌到3%</title>
+      <description>AI专栏第53期｜44%跌到3%。一道难题，有AI在手时，愿意说「我不知道」的人从44%跌到3%——而题目是模型几乎总答错的问题。本期把AI落地的隐性代价逐项算清：被压制的追问、判断债务、能力惩罚与隐性税、想法广度收窄、中层修补。结论：AI落地的管理议程不是消除摩擦，而是重新设计摩擦的位置与形态——让省时间的摩擦消失，让长能力的摩擦留下来；先自己想，再看AI怎么说。附可直接附在导入方案后的「摩擦清单」。改编自专栏文章《有些摩擦值得保留：AI 落地的隐性代价清单》。</description>
+      <pubDate>Mon, 21 Dec 2026 12:55:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-53.mp3" length="7351341" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep53</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep53.jpg"/>
+      <itunes:duration>15:19</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>AI专栏第52期｜812加元买的教训</title>
       <description>AI专栏第52期｜812加元买的教训。加航因聊天机器人一句错误回答被判赔812.02加元，法庭理由是聊天机器人就是官网的一部分；Klarna首月AI客服处理230万次对话、相当于700名全职客服，一年零三个月后却请回人工——同一套系统换一套评估标准，结论完全翻转。本期讲智能体上线前先把「好」写清楚：验收标准由业务方写在采购与上线之前，评估飞轮五步是最低保障、不是质量证明；智能体对外说的每一句话都是公司的正式表态，责任人须事先写进SOP。附七项自查。改编自专栏文章《Klarna 请回了人工，加航赔了 812 加元：智能体上线前，先把&quot;好&quot;写清楚》。</description>
       <pubDate>Sun, 20 Dec 2026 13:15:00 +0800</pubDate>
