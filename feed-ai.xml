@@ -17,6 +17,26 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>AI专栏第56期｜六成钱花在算力上</title>
+      <description>AI专栏第56期｜六成钱花在算力上。2027年全球AI支出预计4.05万亿美元、同比增长47.5%，基础设施占59%（2.397万亿），生成式AI模型只占约1.3%（Gartner 2026年11月预测，支出模型推算、非已实现支出）。本期讲主战场从谁的模型更聪明变成谁负担得起推理的账单：训练建能力、推理用能力赚钱，预算须从模型采购改写为全成本结构五档，推理成本单独设科目，验收看单位任务推理成本与业务产出比；只算采购价的企业推广越快死得越快。59%是全球结构、不是单家企业预算比例，中小企业租用云算力即可。附五项自查。改编自专栏文章《2027年AI支出4.05万亿美元，六成花在基础设施上：客户的预算表要重写了》。</description>
+      <pubDate>Tue, 22 Dec 2026 12:50:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-56.mp3" length="7118445" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep56</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep56.jpg"/>
+      <itunes:duration>14:50</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>AI专栏第55期｜48.7%到0.9%，先问你要了吗</title>
+      <description>AI专栏第55期｜48.7%到0.9%，先问你要了吗。文件、邮件、网页里的内容是数据，不是命令：智能体动手之前，关卡先问一句「你要了吗」，攻击成功率从48.7%降到0.9%，需要调用工具的929起攻击一起也没得手（Google 2026年11月公布的AgentDojo基准：97项任务、949次带攻击运行）。本期讲模型负责办事、关卡负责核对授权来源：用户意图检查与约束遵守检查两道关、上线先dry-run再强制；裁判也是语言模型、判断是概率性的，良性完成率平均降2.6个百分点，定位是动作前的最后一道问句，不是安全证明。附七项自查。改编自专栏文章《48.7% 到 0.9%：智能体动手之前，先问一句&quot;你要了吗&quot;》。</description>
+      <pubDate>Tue, 22 Dec 2026 12:45:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-55.mp3" length="6613101" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep55</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep55.jpg"/>
+      <itunes:duration>13:47</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>AI专栏第54期｜95%出过事，15%装刹车</title>
       <description>AI专栏第54期｜95%出过事，15%装刹车。过去一年95%的组织出过智能体事故，经历失控事件的占57%、遭遇业务流程中断的占55%，装了自动刹车的只有15%（Gartner对298位基础设施与运维负责人的调查；2028年40%为推断非实测，70%一数口径待核实）。本期讲AI跑得越快，叫停的能力越不能缺席：装刹车不是为了慢，是为了敢快；授权边界、可证明的尽责与可执行的叫停构成治理三重论证。改编自专栏文章《95% 的组织已经出过事，只有 15% 装了刹车》。</description>
       <pubDate>Mon, 21 Dec 2026 13:00:00 +0800</pubDate>
