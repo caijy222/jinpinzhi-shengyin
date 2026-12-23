@@ -17,6 +17,26 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>AI专栏第58期｜先查户口，再上岗</title>
+      <description>AI专栏第58期｜先查户口，再上岗。小色与阿稳讨论：Google把智能体花名册搬进GKE集群——注册表三件（身份：每Pod一份短期SPIFFE证书；登记：贴标签自动入册；归属：划进AI Application治理边界）加三道门（进门按工具名授权、取消订单在到达服务器前被拒；出门查注册表与内容筛查；串门东西向解析到工具名裁决），权限按名、按工具管，不按IP。但花名册只解决谁在场：预览仅两区域、身份不证明该不该、内容筛查是概率判断、没贴标签不在册下线不注销是数字吃空饷。治理是每天点名，不是买一次工具。落点七项自查，贴标签与dry-run本周就能查。改编自专栏文章《先领身份证，再上岗干活：Google 把智能体的花名册搬进 GKE 集群》，事实引Google Cloud官方博客与发布说明，预览边界已注明。</description>
+      <pubDate>Wed, 23 Dec 2026 13:21:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-58.mp3" length="6739053" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep58</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep58.jpg"/>
+      <itunes:duration>14:02</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>AI专栏第57期｜治理越严越不敢判断</title>
+      <description>AI专栏第57期｜治理越严越不敢判断。小色与阿稳讨论：人在环路、升级审批、留痕审计这些「保险」也在发信号，告诉一线谁被信任、哪种推理被看重。帕蒂尔团队映射14个AI治理框架，提炼四类问责信号——人在环路、升级与推翻、文档与可审计性、风险分级监督，单独合理、合在一起让一线交出判断权：安全运营中心日均4484条警报67%未被调查，反洗钱90%–95%警报为误报仍须逐一留痕。处方不是拆治理，是重校信号、不废监督：先判断再对照、协商后决定、说出依据、质疑一致；治理强度与错误代价成正比，不与管理者焦虑成正比。AI治理的考题不是系统有多准，而是人还敢不敢判断。改编自专栏文章《治理越严，一线越不敢判断：MIT Sloan 的 AI 治理悖论》，源头为MIT Sloan Management Review 2026年11月2日帕蒂尔《AI治理悖论》；作者自承无纵向证据，四项再校准效应待实证。</description>
+      <pubDate>Wed, 23 Dec 2026 13:20:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-57.mp3" length="6243309" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep57</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep57.jpg"/>
+      <itunes:duration>13:00</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>AI专栏特别期｜知道变便宜了，行动变贵了</title>
       <description>AI专栏特别期｜知道变便宜了，行动变贵了。小色与阿稳讨论版首秀。AI让信息处理和日常协调变得便宜，稀缺的不再是知道该做什么，而是组织把知道变成行动的能力：放弃什么、保留什么、重构什么、说服谁。本期从电力史与沃尔玛现场，聊到苹果知识架构、海尔生态架构、拜耳治理架构三种组织架构的代价，再落到三条应用动作——先诊断瓶颈再选架构、把放弃清单写进AI战略、首席执行官亲自当架构师，并给出四周最小试验。工具人人可买，架构必须自建。本期为特别期，改编自专栏草稿《知道变便宜了，行动变贵了》（尚未发表、待定稿），依据《哈佛商业评论》2026年12月16日文章，正文细节经二手转述交叉核对，三案为说明性案例、非因果证明。</description>
       <pubDate>Wed, 23 Dec 2026 01:35:00 +0800</pubDate>

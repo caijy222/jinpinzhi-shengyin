@@ -19,6 +19,30 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Episode 58 | No ID, No Job</title>
+      <link>https://www.gold-q.com/audio/ai-58-en.mp3</link>
+      <description>Episode 58 | No ID, No Job. Google moves the agent roster into GKE: one registry (identity — a short-lived SPIFFE certificate per Pod; registration — label to enroll; ownership — an AI Application governance boundary) and three gates (inbound authorization by tool name, so cancel-order is refused before it reaches the server; outbound registry checks plus content screening; east-west calls resolved to tool names). Permissions are governed by name and tool, not IP. But the roster only proves who is present: preview in two regions, identity does not prove intent, screening is probabilistic, and unlabeled or never-deregistered agents are ghost entries. Governance is daily roll call, not a one-time tool purchase. Seven checks, with labeling and dry-run auditable this week. Adapted from the column article on Google governing AI agents on GKE, from official Google Cloud sources; preview limits noted.</description>
+      <pubDate>Wed, 23 Dec 2026 13:21:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-58-en.mp3" length="6568365" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep58</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep58.jpg"/>
+      <itunes:duration>821</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 57 | Stricter Governance, Weaker Judgment</title>
+      <link>https://www.gold-q.com/audio/ai-57-en.mp3</link>
+      <description>Episode 57 | Stricter Governance, Weaker Judgment. The insurance sends a signal: human-in-the-loop, escalation, and audit trails tell the frontline who is trusted and when independent thinking is unwelcome. Mapping fourteen AI governance frameworks, Shefali V. Patil finds four accountability signals — human in the loop, escalation and override, documentation and auditability, and risk-tiered oversight — each reasonable alone, together able to make the frontline surrender judgment: security teams facing 4,484 alerts a day with 67% uninvestigated, anti-money-laundering alerts 90–95% false positives yet each documented for audit. The prescription is recalibrate the signals, keep the oversight: judge first then compare, negotiate then decide, state your basis, question agreement. Governance intensity should scale with the cost of error, not managerial anxiety. Adapted from the column article on the MIT Sloan AI governance paradox (MIT Sloan Management Review, November 2, 2026); no longitudinal evidence yet, effect sizes unverified.</description>
+      <pubDate>Wed, 23 Dec 2026 13:20:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-57-en.mp3" length="7003821" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep57</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep57.jpg"/>
+      <itunes:duration>875</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Episode 56 | Six in Ten Dollars Buy Compute</title>
       <link>https://www.gold-q.com/audio/ai-56-en.mp3</link>
       <description>Episode 56 | Six in Ten Dollars Buy Compute. Global AI spending is forecast at $4.05 trillion in 2027, up 47.5%, with infrastructure at 59% ($2.397 trillion) and generative AI models at about 1.3% (Gartner forecast, November 2026; modeled spending, not realized). The contest has moved from whose model is smarter to who can afford the inference bill: training builds capability, inference earns money with it, so budgets must shift from model purchase to a five-bucket full-cost structure with inference on its own line and acceptance by unit inference cost versus business output. Counting only purchase price means scaling faster and dying faster. The 59% is a global structure, not a single firm budget ratio; smaller firms rent cloud compute. Plus a five-item self-check. Adapted from the column article on 2027 AI spending and rewriting the client budget.</description>
