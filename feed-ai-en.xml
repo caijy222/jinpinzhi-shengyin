@@ -19,13 +19,37 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Episode 60 | No Ledger, No Scale</title>
+      <link>https://www.gold-q.com/audio/ai-60-en.mp3</link>
+      <description>Episode 60 | No Ledger, No Scale. Enterprise AI spending has doubled to 3.3% of revenue, with 80% outside the IT budget scattered across business units — scaling on a ledger nobody can read is scaling out of control. BCG, drawing on more than 1,300 executives and some 7,000 earnings calls, estimates AI will need 2.6 trillion dollars of revenue by 2030, with enterprise AI rising from 5% to 25% of technology spend; IDC expects the top 1,000 firms to underestimate AI infrastructure costs by up to 30% by 2027. Run-first has boundaries: pilots, scouting, and sub-1% spend can bookkeep lightly; past the line, build the ledger. Cost per result, not per token; reprice procurement; let the CFO gatekeep early. Adapted from the column article on cost visibility deciding how far AI scale can go, sourced from BCG, December 1, 2026.</description>
+      <pubDate>Thu, 24 Dec 2026 13:30:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-60-en.mp3" length="7061613" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep60</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep60.jpg"/>
+      <itunes:duration>883</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 59 | Save 20, Lose 40</title>
+      <link>https://www.gold-q.com/audio/ai-59-en.mp3</link>
+      <description>Episode 59 | Save 20, Lose 40. A report written 20 minutes faster, then 40 minutes spent moving and checking numbers — why do faster tools make work harder? The problem is not the tools, it is where the intelligence sits: AI pasted outside the core system charges a coordination tax. In a Workday-led survey of 6,100 professionals, 61% said core process changes are slow and disruptive, 64% said teams argue over whose numbers are right, and 40% mostly work around core systems; 60% of organizations embedding AI in core workflows reported task time down 25% or more, versus 36% that did not — a pattern, not causation, from a vendor-led survey. The fix is governance: count glue hours, accept on end-to-end time saved, and deadline every pilot into the core. Adapted from the column article on AI outside the system charging a coordination tax, sourced from Harvard Business Review, December 1, 2026.</description>
+      <pubDate>Thu, 24 Dec 2026 13:25:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-59-en.mp3" length="6796269" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep59</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep59.jpg"/>
+      <itunes:duration>849</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Episode 58 | No ID, No Job</title>
       <link>https://www.gold-q.com/audio/ai-58-en.mp3</link>
       <description>Episode 58 | No ID, No Job. Google moves the agent roster into GKE: one registry (identity — a short-lived SPIFFE certificate per Pod; registration — label to enroll; ownership — an AI Application governance boundary) and three gates (inbound authorization by tool name, so cancel-order is refused before it reaches the server; outbound registry checks plus content screening; east-west calls resolved to tool names). Permissions are governed by name and tool, not IP. But the roster only proves who is present: preview in two regions, identity does not prove intent, screening is probabilistic, and unlabeled or never-deregistered agents are ghost entries. Governance is daily roll call, not a one-time tool purchase. Seven checks, with labeling and dry-run auditable this week. Adapted from the column article on Google governing AI agents on GKE, from official Google Cloud sources; preview limits noted.</description>
       <pubDate>Wed, 23 Dec 2026 13:21:00 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-58-en.mp3" length="6568365" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep58</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep58.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep58-20261224-v3.jpg"/>
       <itunes:duration>821</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -37,7 +61,7 @@
       <pubDate>Wed, 23 Dec 2026 13:20:00 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-57-en.mp3" length="7003821" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep57</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep57.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep57-20261224-v3.jpg"/>
       <itunes:duration>875</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -49,7 +73,7 @@
       <pubDate>Tue, 22 Dec 2026 12:50:00 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-56-en.mp3" length="6950637" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep56</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep56.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep56-20261224-v3.jpg"/>
       <itunes:duration>869</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -61,7 +85,7 @@
       <pubDate>Tue, 22 Dec 2026 12:45:00 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-55-en.mp3" length="6711981" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep55</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep55.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep55-20261224-v3.jpg"/>
       <itunes:duration>839</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -73,7 +97,7 @@
       <pubDate>Mon, 21 Dec 2026 13:00:00 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-54-en.mp3" length="6184557" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep54</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep54.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep54-20261224-v3.jpg"/>
       <itunes:duration>773</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -85,7 +109,7 @@
       <pubDate>Mon, 21 Dec 2026 12:55:00 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-53-en.mp3" length="6456813" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep53</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep53.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep53-20261224-v3.jpg"/>
       <itunes:duration>807</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -97,7 +121,7 @@
       <pubDate>Sun, 20 Dec 2026 13:15:00 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-52-en.mp3" length="6365421" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep52</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep52.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep52-20261224-v3.jpg"/>
       <itunes:duration>796</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -109,7 +133,7 @@
       <pubDate>Sun, 20 Dec 2026 13:10:00 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-51-en.mp3" length="6721197" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep51</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep51.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep51-20261224-v3.jpg"/>
       <itunes:duration>840</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -121,7 +145,7 @@
       <pubDate>Sat, 19 Dec 2026 13:35:00 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-50-en.mp3" length="6877485" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep50</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep50.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep50-20261224-v3.jpg"/>
       <itunes:duration>860</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -133,7 +157,7 @@
       <pubDate>Sat, 19 Dec 2026 13:30:00 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-49-en.mp3" length="6993837" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep49</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep49.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep49-20261224-v3.jpg"/>
       <itunes:duration>874</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -145,7 +169,7 @@
       <pubDate>Fri, 18 Dec 2026 13:30:00 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-47-en.mp3" length="6691821" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep47</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep47.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep47-20261224-v3.jpg"/>
       <itunes:duration>836</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -157,7 +181,7 @@
       <pubDate>Fri, 18 Dec 2026 13:30:00 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-48-en.mp3" length="7165677" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep48</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep48.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep48-20261224-v3.jpg"/>
       <itunes:duration>896</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -169,7 +193,7 @@
       <pubDate>Thu, 17 Dec 2026 13:15:00 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-45-en.mp3" length="6815853" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep45</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep45.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep45-20261224-v3.jpg"/>
       <itunes:duration>852</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -181,7 +205,7 @@
       <pubDate>Thu, 17 Dec 2026 13:15:00 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-46-en.mp3" length="7078701" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep46</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep46.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep46-20261224-v3.jpg"/>
       <itunes:duration>885</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -193,7 +217,7 @@
       <pubDate>Wed, 16 Dec 2026 13:28:15 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-43-en.mp3" length="6341613" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep43</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep43.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep43-20261224-v3.jpg"/>
       <itunes:duration>793</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -205,7 +229,7 @@
       <pubDate>Wed, 16 Dec 2026 13:28:15 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-44-en.mp3" length="6988653" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep44</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep44.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep44-20261224-v3.jpg"/>
       <itunes:duration>874</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -217,7 +241,7 @@
       <pubDate>Tue, 15 Dec 2026 13:38:15 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-41-en.mp3" length="7049517" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep41</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep41.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep41-20261224-v3.jpg"/>
       <itunes:duration>881</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -229,7 +253,7 @@
       <pubDate>Tue, 15 Dec 2026 13:38:15 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-42-en.mp3" length="7134381" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep42</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep42.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep42-20261224-v3.jpg"/>
       <itunes:duration>892</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -241,7 +265,7 @@
       <pubDate>Mon, 14 Dec 2026 13:49:49 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-39-en.mp3" length="6629229" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep39</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep39.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep39-20261224-v3.jpg"/>
       <itunes:duration>829</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -253,7 +277,7 @@
       <pubDate>Mon, 14 Dec 2026 13:49:49 +0800</pubDate>
       <enclosure url="https://www.gold-q.com/audio/ai-40-en.mp3" length="7159533" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-en-ep40</guid>
-      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep40.jpg"/>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep40-20261224-v3.jpg"/>
       <itunes:duration>895</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
