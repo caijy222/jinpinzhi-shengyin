@@ -17,6 +17,26 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>AI专栏第62期｜模型被换，你知道吗</title>
+      <description>AI专栏第62期｜模型被换，你知道吗。小色与阿稳讨论：你点的还是2.5 Pro，上菜的已是3.8 Flash，代码一行没改。这不是一次技术升级，而是供应商单方换标的——模型、价格、接口三处同时变，责任仍在调用方。12月限时价输入0.75、输出3.75美元，2027年1月1日起翻倍；自动路由保不断连，不保效果不变。基线在，供应商换什么你都有数：版本进验收基线、预算按一月价重算、回归评估先行。改编自专栏文章《你点的还是 2.5 Pro，上菜的已是 3.8 Flash：模型被换掉的那一天》，事实引Gemini API官方更新日志与价目表。</description>
+      <pubDate>Fri, 25 Dec 2026 13:40:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-62.mp3" length="7251501" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep62</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep62.jpg"/>
+      <itunes:duration>15:06</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>AI专栏第61期｜降价的是小集群</title>
+      <description>AI专栏第61期｜降价的是小集群。小色与阿稳讨论：算力最高降35%，为什么账单反而更难算？降价的是低于5000张GPU的小型零散集群，降20%至35%；高带宽紧密互联的超大规模训练集群供不应求、价格还在涨，一个平均数藏住两个市场。控制权正从芯片转向调度权与过路费，只比单卡租金，省下的钱会在抽成、闲置与迁移里加倍还回。顺序决定结局：先治流程、再接智能体、守住收费站；硬件可以等降价，6至12个月的组织准备不能等。改编自专栏文章《算力降了 35%，为什么企业的 AI 账单反而更难算了？》，价格数字引2026年11月底研究机构爆料与马斯克公开澄清，正反案例为示意性案例。</description>
+      <pubDate>Fri, 25 Dec 2026 13:35:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-61.mp3" length="7279917" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep61</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep61.jpg"/>
+      <itunes:duration>15:10</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>AI专栏第60期｜账算不清，别踩油门</title>
       <description>AI专栏第60期｜账算不清，别踩油门。小色与阿稳讨论：企业AI支出一年翻倍、占营收3.3%，其中80%不在IT预算内、散在各业务部门——账算不清时踩油门，规模化就是失控。BCG分析1300多名高管与约7000场财报电话会：到2030年支撑AI发展需要2.6万亿美元AI收入，企业AI占技术支出将从5%升至25%；IDC预测全球前1000家企业到2027年将低估AI基础设施成本最高30%。先跑再算有边界：试点、探路、支出未过营收1%可轻量记账，过线必须建账本。落点三条：成本按结果算不按token算、采购改计价、让CFO提前守门。改编自专栏文章《先算清账，再谈规模：AI 支出翻倍之后，成本可见性决定能走多远》，事实引BCG 2026年12月1日文章。</description>
       <pubDate>Thu, 24 Dec 2026 13:30:00 +0800</pubDate>
@@ -450,10 +470,10 @@
       <title>AI专栏第18期｜25%对1%：试点赢了，公司没赢</title>
       <description>AI专栏第18期｜25%对1%：试点赢了，公司没赢。客服用上 AI 助手三个月处理量涨了 25%，38 个 OECD 国家人均产出只多了 1% 上下。本期讲 IMF 工作论文 WP/26/204 的专利数据证据：AI 专利翻倍对应劳动生产率提高 0.6%–0.9%、已兑现 0.8%–1.2%、长期上限约 3.8%，以及红利落在时间与人才结构里、三条管理启示——先问扩散到哪了。改编自专栏文章《人工智能与总劳动生产率：来自专利数据的证据》。</description>
       <pubDate>Thu, 03 Dec 2026 12:52:18 +0800</pubDate>
-      <enclosure url="https://www.gold-q.com/audio/ai-18.mp3" length="7222317" type="audio/mpeg"/>
+      <enclosure url="https://www.gold-q.com/audio/ai-18.mp3" length="6588333" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-ep18</guid>
       <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep18.jpg"/>
-      <itunes:duration>15:03</itunes:duration>
+      <itunes:duration>13:43</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
