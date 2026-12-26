@@ -17,6 +17,26 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>AI专栏第64期｜先砍人，再等回报？</title>
+      <description>AI专栏第64期｜先砍人，再等回报？小色与阿稳讨论：92%的组织扩大AI预算，54%的CFO却打算用削减销售管理费用人头买单。问题不在砍不砍，而在时序——工作流还没接手、机构知识还没沉淀就先减员，等于房子没盖好先拆脚手架。减员节奏不得快于工作流接手节奏；效率型回报与能力型回报分开考核、预算分开管理。改编自专栏文章《先砍人，再等 AI 回报：54% 的 CFO 正在犯一个时序错误》，数据引高德纳2026年11月30日调查（150名财务高管，计划数非已发生数）。</description>
+      <pubDate>Sat, 26 Dec 2026 13:40:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-64.mp3" length="7318125" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep64</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep64.jpg"/>
+      <itunes:duration>15:15</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>AI专栏第63期｜算力是投入，智能是产出</title>
+      <description>AI专栏第63期｜算力是投入，智能是产出。小色与阿稳讨论：钱花了、算力买了、最强的模型上线了，账本却越算越亏，问题往往不在投入不够，而在衡量的标尺错了。算力是投入，智能是产出，价值是最终衡量标准；下半场比完成一项有效任务的综合成本与实际价值，单个词元更便宜不等于任务总成本更低。词元使用、生产、算力交付三条效率线分开算账，立项评审六问任一答不上来，先补作业再谈投入；混合架构的治理成本与数据主权须单独列栏。改编自专栏文章《AI 下半场的胜负手：算力是投入，智能效率才是产出》，核心判断引联想集团董事长杨元庆署名评论，联想内部收益数据为企业自报、未经第三方核验。</description>
+      <pubDate>Sat, 26 Dec 2026 13:35:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-63.mp3" length="7807917" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep63</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep63.jpg"/>
+      <itunes:duration>16:16</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>AI专栏第62期｜模型被换，你知道吗</title>
       <description>AI专栏第62期｜模型被换，你知道吗。小色与阿稳讨论：你点的还是2.5 Pro，上菜的已是3.8 Flash，代码一行没改。这不是一次技术升级，而是供应商单方换标的——模型、价格、接口三处同时变，责任仍在调用方。12月限时价输入0.75、输出3.75美元，2027年1月1日起翻倍；自动路由保不断连，不保效果不变。基线在，供应商换什么你都有数：版本进验收基线、预算按一月价重算、回归评估先行。改编自专栏文章《你点的还是 2.5 Pro，上菜的已是 3.8 Flash：模型被换掉的那一天》，事实引Gemini API官方更新日志与价目表。</description>
       <pubDate>Fri, 25 Dec 2026 13:40:00 +0800</pubDate>

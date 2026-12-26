@@ -19,6 +19,54 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Episode 64 | Cut First, Returns Later?</title>
+      <link>https://www.gold-q.com/audio/ai-64-en.mp3</link>
+      <description>Episode 64 | Cut First, Returns Later? Xiaose and Marcus discuss a sequencing trap: 92% of organizations are expanding AI budgets, yet 54% of CFOs plan to fund the growth by cutting SG&amp;A headcount. The issue is not whether to cut, but when — cutting before workflows can take over and knowledge is captured is removing the scaffolding before the building stands. Headcount reduction must not move faster than workflow takeover. Adapted from our column article; data from Gartner, November 30, 2026, 150 finance executives, plans not outcomes.</description>
+      <pubDate>Sat, 26 Dec 2026 13:40:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-64-en.mp3" length="7143021" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep64</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep64.jpg"/>
+      <itunes:duration>893</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 63 | Intelligence Efficiency Wins</title>
+      <link>https://www.gold-q.com/audio/ai-63-en.mp3</link>
+      <description>Episode 63 | Intelligence Efficiency Wins. Xiaose and Marcus discuss why the AI ledger looks worse after buying compute and deploying the strongest model: the ruler is wrong. Compute is input, intelligence is output, value is the final measure; the second half compares total cost and real value per completed useful task. Token use, token production, and compute delivery are three separate ledgers, and governance cost must be counted on its own line. Adapted from our column article; the core judgment comes from Lenovo chairman Yang Yuanqing, and Lenovo benefit numbers are self-reported, not third-party verified.</description>
+      <pubDate>Sat, 26 Dec 2026 13:35:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-63-en.mp3" length="7173357" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep63</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep63.jpg"/>
+      <itunes:duration>897</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 62 | Your Model Was Swapped</title>
+      <link>https://www.gold-q.com/audio/ai-62-en.mp3</link>
+      <description>Episode 62 | Your Model Was Swapped. You ordered 2.5 Pro; what arrived is 3.8 Flash, and not one line of code changed. This was not a technology upgrade but a supplier unilaterally swapping the subject: model, price and interface changed together, while responsibility stayed with the caller. December's limited price of $0.75 input and $3.75 output doubles on January 1, 2027; automatic routing guarantees connection, not unchanged results. With a baseline, whatever the supplier swaps, you know where you stand: version in the acceptance baseline, budget at January prices, regression evaluation first. Adapted from the column article on the day the model was swapped, sourced from the official Gemini API changelog and price list.</description>
+      <pubDate>Fri, 25 Dec 2026 13:40:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-62-en.mp3" length="6433773" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep62</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep62.jpg"/>
+      <itunes:duration>804</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 61 | Cheaper Compute, Harder Bills</title>
+      <link>https://www.gold-q.com/audio/ai-61-en.mp3</link>
+      <description>Episode 61 | Cheaper Compute, Harder Bills. Compute down up to 35%, yet enterprise AI bills got harder to read — because the discount is only in small scattered clusters below 5,000 GPUs, down 20% to 35%, while tightly interconnected frontier training clusters remain scarce and rising. One average hides two markets. Control is migrating from chips to dispatch rights and tolls; comparing only per-card rent repays the savings doubled in cuts, idle capacity and migration. Sequence decides: fix the process, then connect agents, guard your toll booth; hardware can wait for discounts, 6 to 12 months of organizational preparation cannot. Adapted from the column article on compute down 35%, with prices from late-November 2026 reporting and Elon Musk's public clarification; cases are illustrative.</description>
+      <pubDate>Fri, 25 Dec 2026 13:35:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-61-en.mp3" length="6956013" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep61</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep61.jpg"/>
+      <itunes:duration>869</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Episode 60 | No Ledger, No Scale</title>
       <link>https://www.gold-q.com/audio/ai-60-en.mp3</link>
       <description>Episode 60 | No Ledger, No Scale. Enterprise AI spending has doubled to 3.3% of revenue, with 80% outside the IT budget scattered across business units — scaling on a ledger nobody can read is scaling out of control. BCG, drawing on more than 1,300 executives and some 7,000 earnings calls, estimates AI will need 2.6 trillion dollars of revenue by 2030, with enterprise AI rising from 5% to 25% of technology spend; IDC expects the top 1,000 firms to underestimate AI infrastructure costs by up to 30% by 2027. Run-first has boundaries: pilots, scouting, and sub-1% spend can bookkeep lightly; past the line, build the ledger. Cost per result, not per token; reprice procurement; let the CFO gatekeep early. Adapted from the column article on cost visibility deciding how far AI scale can go, sourced from BCG, December 1, 2026.</description>
