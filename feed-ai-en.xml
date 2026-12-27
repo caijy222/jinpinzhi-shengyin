@@ -19,6 +19,30 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Episode 66 | 600x Compute, Still Stuck?</title>
+      <link>https://www.gold-q.com/audio/ai-66-en.mp3</link>
+      <description>Episode 66 | 600x Compute, Still Stuck? Xiaose and Marcus discuss a mismatch: compute capacity is up about 600 fold, while critical data throughput grew only 12 to 65 fold. McKinsey judges the bottleneck is allocation, not volume; smarter allocation could unlock about $68 billion, over half from applications already proven yet not scaled. Adapted from our column article; the $68 billion is a McKinsey estimate, method undisclosed.</description>
+      <pubDate>Sun, 27 Dec 2026 13:30:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-66-en.mp3" length="6399405" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep66</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep66.jpg"/>
+      <itunes:duration>800</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 65 | The Key Is Out, Is the Lock On?</title>
+      <link>https://www.gold-q.com/audio/ai-65-en.mp3</link>
+      <description>Episode 65 | The Key Is Out, Is the Lock On? Xiaose and Marcus discuss agents moving from reading permissions to changing them. Before handing over the key: separate identity, least privilege, deny policies, get before set, tool inventory, audit in the daily report, and sandbox first. Adapted from our column article; dates, tool names and constraints from Google Cloud documentation, deletion incident reported by The Register.</description>
+      <pubDate>Sun, 27 Dec 2026 13:25:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-65-en.mp3" length="6176109" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep65</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep65.jpg"/>
+      <itunes:duration>772</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Episode 64 | Cut First, Returns Later?</title>
       <link>https://www.gold-q.com/audio/ai-64-en.mp3</link>
       <description>Episode 64 | Cut First, Returns Later? Xiaose and Marcus discuss a sequencing trap: 92% of organizations are expanding AI budgets, yet 54% of CFOs plan to fund the growth by cutting SG&amp;A headcount. The issue is not whether to cut, but when — cutting before workflows can take over and knowledge is captured is removing the scaffolding before the building stands. Headcount reduction must not move faster than workflow takeover. Adapted from our column article; data from Gartner, November 30, 2026, 150 finance executives, plans not outcomes.</description>

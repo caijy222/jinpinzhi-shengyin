@@ -17,6 +17,26 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>AI专栏第66期｜算力扩600倍，为何还堵？</title>
+      <description>AI专栏第66期｜算力扩600倍，为何还堵？小色与阿稳讨论：算力容量扩张约600倍，关键数据吞吐只增长12至65倍。麦肯锡判断，瓶颈不在算力总量，而在算力与数据的错配；更聪明的分配可解锁约680亿美元额外价值，过半来自已验证却未规模化的应用。改编自专栏文章《算力扩了600倍，AI却卡在门口：瓶颈不在总量，在分配》，680亿美元为麦肯锡估算观点，方法未披露。</description>
+      <pubDate>Sun, 27 Dec 2026 13:30:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-66.mp3" length="6866733" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep66</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep66.jpg"/>
+      <itunes:duration>14:18</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>AI专栏第65期｜钥匙交出去了，锁装了吗？</title>
+      <description>AI专栏第65期｜钥匙交出去了，锁装了吗？小色与阿稳讨论：智能体从只能查权限，走到能改权限。钥匙交出去之前，独立身份、最小权限、拒绝策略、先取后改、清单盘点、审计日报、沙箱先行，七项规矩要先立好。改编自专栏文章《钥匙交出去了，锁还没装：智能体拿到改权限的那一天》，日期、工具名与约束引 Google Cloud 官方说明，删库事件引 The Register 报道。</description>
+      <pubDate>Sun, 27 Dec 2026 13:25:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-65.mp3" length="7522221" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep65</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep65.jpg"/>
+      <itunes:duration>15:40</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>AI专栏第64期｜先砍人，再等回报？</title>
       <description>AI专栏第64期｜先砍人，再等回报？小色与阿稳讨论：92%的组织扩大AI预算，54%的CFO却打算用削减销售管理费用人头买单。问题不在砍不砍，而在时序——工作流还没接手、机构知识还没沉淀就先减员，等于房子没盖好先拆脚手架。减员节奏不得快于工作流接手节奏；效率型回报与能力型回报分开考核、预算分开管理。改编自专栏文章《先砍人，再等 AI 回报：54% 的 CFO 正在犯一个时序错误》，数据引高德纳2026年11月30日调查（150名财务高管，计划数非已发生数）。</description>
       <pubDate>Sat, 26 Dec 2026 13:40:00 +0800</pubDate>
