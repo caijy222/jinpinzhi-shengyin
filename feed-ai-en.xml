@@ -19,6 +19,30 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Episode 68 | Connect the Library, Set the Rules</title>
+      <link>https://www.gold-q.com/audio/ai-68-en.mp3</link>
+      <description>Episode 68 | Connect the Library, Set the Rules. Xiaose and Marcus discuss four data stores in two days and nearly ninety in half a month: agents now enter business systems, not just talk. Connecting a knowledge base is rule-setting, not wiring. Before an agent speaks, ask what it has read, whose it was, and who answers if it read wrong. Adapted from our column article; dates and product names from Google Cloud release notes.</description>
+      <pubDate>Mon, 28 Dec 2026 14:30:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-68-en.mp3" length="7043373" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep68</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep68.jpg"/>
+      <itunes:duration>880</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 67 | Saving Most, Gaining Least?</title>
+      <link>https://www.gold-q.com/audio/ai-67-en.mp3</link>
+      <description>Episode 67 | Saving Most, Gaining Least? Xiaose and Marcus discuss an inversion in procurement AI: only 23% of chief procurement officers say AI delivered very high value on procurement cost and business outcomes, below the 34% for employee productivity and speed. High-readiness organizations reach high value at 36%, low-readiness ones at 13%. Readiness decides who gets value; value grows in the organization, not on the tool. Adapted from our column article, based on Gartner's December 1, 2026 release; sample of 213 procurement executives, very high value is a subjective rating.</description>
+      <pubDate>Mon, 28 Dec 2026 14:25:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-67-en.mp3" length="6967341" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep67</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep67.jpg"/>
+      <itunes:duration>871</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Episode 66 | 600x Compute, Still Stuck?</title>
       <link>https://www.gold-q.com/audio/ai-66-en.mp3</link>
       <description>Episode 66 | 600x Compute, Still Stuck? Xiaose and Marcus discuss a mismatch: compute capacity is up about 600 fold, while critical data throughput grew only 12 to 65 fold. McKinsey judges the bottleneck is allocation, not volume; smarter allocation could unlock about $68 billion, over half from applications already proven yet not scaled. Adapted from our column article; the $68 billion is a McKinsey estimate, method undisclosed.</description>

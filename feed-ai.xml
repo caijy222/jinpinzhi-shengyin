@@ -17,6 +17,26 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>AI专栏第68期｜接知识库，先立规矩</title>
+      <description>AI专栏第68期｜接知识库，先立规矩。小色与阿稳讨论：两天四个、半月近九十个数据存储正式可用，智能体从会说话变成进得去业务系统。接知识库不是接线，是立规矩：张口之前先问它读过什么、读的东西是谁的、读错了谁负责。答案有出处、有人管、有保质期，它说的话才算数。改编自专栏文章《智能体张口之前，先问它读过什么：接知识库不是接线，是立规矩》，日期与产品名引Google Cloud官方发布说明。</description>
+      <pubDate>Mon, 28 Dec 2026 14:30:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-68.mp3" length="6917613" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep68</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep68.jpg"/>
+      <itunes:duration>14:25</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>AI专栏第67期｜最想省钱，回报最弱？</title>
+      <description>AI专栏第67期｜最想省钱，回报最弱？小色与阿稳讨论采购AI的价值倒挂：仅23%的首席采购官认为AI在采购成本与商业结果上带来非常高价值，低于员工生产力与速度的34%；高准备度组织获得高价值的比例为36%，低准备度组织为13%，接近3倍。准备度决定谁能从采购AI中拿到价值，价值不长在工具上，长在组织里。改编自专栏文章《最想省钱的地方，AI回报最弱：采购AI的价值账该怎么算》，依据高德纳2026年12月1日新闻稿，样本213名采购高管，非常高价值为主观评价。</description>
+      <pubDate>Mon, 28 Dec 2026 14:25:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-67.mp3" length="7199853" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep67</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep67.jpg"/>
+      <itunes:duration>15:00</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>AI专栏第66期｜算力扩600倍，为何还堵？</title>
       <description>AI专栏第66期｜算力扩600倍，为何还堵？小色与阿稳讨论：算力容量扩张约600倍，关键数据吞吐只增长12至65倍。麦肯锡判断，瓶颈不在算力总量，而在算力与数据的错配；更聪明的分配可解锁约680亿美元额外价值，过半来自已验证却未规模化的应用。改编自专栏文章《算力扩了600倍，AI却卡在门口：瓶颈不在总量，在分配》，680亿美元为麦肯锡估算观点，方法未披露。</description>
       <pubDate>Sun, 27 Dec 2026 13:30:00 +0800</pubDate>
