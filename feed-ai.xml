@@ -17,6 +17,26 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>AI专栏第70期｜投入翻倍，差距不到三点</title>
+      <description>AI专栏第70期｜投入翻倍，差距不到三点。小色与阿稳讨论普华永道对标普500成分企业的研究：AI投入翻倍，营收差距为什么只有2.9个百分点？AI不是花钱多少的问题，而是钱花在什么地方的问题：投入强度决定入场，部署深度与技能再造决定能走多远。改编自专栏文章《AI投入翻倍，营收只多2.9个点：领袖企业的钱花在了三处》。</description>
+      <pubDate>Tue, 29 Dec 2026 13:20:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-70.mp3" length="7361133" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep70</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep70.jpg"/>
+      <itunes:duration>15:20</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>AI专栏第69期｜刹车好，才敢踩油门</title>
+      <description>AI专栏第69期｜刹车好，才敢踩油门。小色与阿稳讨论：最快的F1赛车恰恰有最好的刹车，治理之于AI也是如此——它的价值不在设卡，而在让组织敢于授权。治理的本质是分级授权而非统一设卡：低风险几天内放行，高风险严格审查，把控制写进代码。改编自专栏文章《最快的车有最好的刹车：治理如何让AI敢授权》，核心事实来自BCG《良好的治理加速AI成熟》。</description>
+      <pubDate>Tue, 29 Dec 2026 13:10:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-69.mp3" length="7870701" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep69</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep69.jpg"/>
+      <itunes:duration>16:24</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>AI专栏第68期｜接知识库，先立规矩</title>
       <description>AI专栏第68期｜接知识库，先立规矩。小色与阿稳讨论：两天四个、半月近九十个数据存储正式可用，智能体从会说话变成进得去业务系统。接知识库不是接线，是立规矩：张口之前先问它读过什么、读的东西是谁的、读错了谁负责。答案有出处、有人管、有保质期，它说的话才算数。改编自专栏文章《智能体张口之前，先问它读过什么：接知识库不是接线，是立规矩》，日期与产品名引Google Cloud官方发布说明。</description>
       <pubDate>Mon, 28 Dec 2026 14:30:00 +0800</pubDate>
@@ -490,10 +510,10 @@
       <title>AI专栏第22期｜跌到一成，就停住了</title>
       <description>AI专栏第22期｜跌到一成，就停住了。AI 越变越强，高暴露职业的招聘会一路跌下去吗？7 亿多条招聘帖的答案是：跌到约一成左右，就停住了。本期讲 IMF 工作论文的全球证据：高暴露职业招聘平均下降约 6%，峰值近 -10% 后稳定在约 -8%；高暴露低互补职业跌 9.51%，高暴露高互补只跌 4.69%，低暴露高互补反增 2.40%，以及三条管理启示——按任务而不是按岗位做人力规划。改编自专栏文章《AI 变强时，劳动力需求如何变化？来自全球的新证据》。</description>
       <pubDate>Sat, 05 Dec 2026 13:37:23 +0800</pubDate>
-      <enclosure url="https://www.gold-q.com/audio/ai-22.mp3" length="6721965" type="audio/mpeg"/>
+      <enclosure url="https://www.gold-q.com/audio/ai-22.mp3" length="6361005" type="audio/mpeg"/>
       <guid isPermaLink="false">jinpinzhi-ai-column-ep22</guid>
       <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep22.jpg"/>
-      <itunes:duration>14:00</itunes:duration>
+      <itunes:duration>13:15</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
