@@ -19,6 +19,54 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Episode 72 | Profit Stuck at the Interfaces</title>
+      <link>https://www.gold-q.com/audio/ai-72-en.mp3</link>
+      <description>Episode 72 | Profit Stuck at the Interfaces. Xiaose and Marcus discuss why forty percent of large enterprises use AI agents at scale, yet only six percent report significant profit impact. The problem is not model intelligence; AI has been pinned onto old workflows, accelerating single tasks while bypassing the interfaces between them. Adapted from our column article.</description>
+      <pubDate>Wed, 30 Dec 2026 12:35:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-72-en.mp3" length="6929133" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep72</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep72.jpg"/>
+      <itunes:duration>866</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 71 | The Door Is Locked. Who Holds the Key?</title>
+      <link>https://www.gold-q.com/audio/ai-71-en.mp3</link>
+      <description>Episode 71 | The Door Is Locked. Who Holds the Key? Xiaose and Marcus discuss why, after an agent goes live, platforms tighten the door before the model: nine Google security changes in two days, four entry points locking at once, and the management question behind it — how many doors does your agent have, and who holds each key? Adapted from our column article.</description>
+      <pubDate>Wed, 30 Dec 2026 12:35:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-71-en.mp3" length="6990957" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep71</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep71.jpg"/>
+      <itunes:duration>874</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 70 | Double the AI Spend, Under Three Points Ahead</title>
+      <link>https://www.gold-q.com/audio/ai-70-en.mp3</link>
+      <description>Episode 70 | Double the AI Spend, Under Three Points Ahead. Xiaose and Marcus discuss PwC research on S&amp;P 500 companies: why does doubling AI spending buy only 2.9 percentage points of extra revenue growth, and where do the leaders actually put the money? AI is not about how much you spend, but where: intensity gets you in, deployment depth and skill rebuilding decide how far you go. Adapted from our column article.</description>
+      <pubDate>Tue, 29 Dec 2026 13:20:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-70-en.mp3" length="6537837" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep70</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep70.jpg"/>
+      <itunes:duration>817</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 69 | Good Brakes, Deeper Throttle</title>
+      <link>https://www.gold-q.com/audio/ai-69-en.mp3</link>
+      <description>Episode 69 | Good Brakes, Deeper Throttle. Xiaose and Marcus discuss why the fastest Formula One car has the best brakes — and why AI governance works the same way: its value is not blocking, but letting the organization dare to delegate. The essence is tiered delegation, not one uniform checkpoint. Adapted from our column article; core facts from BCG, &quot;Good governance accelerates AI maturity.&quot;</description>
+      <pubDate>Tue, 29 Dec 2026 13:10:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-69-en.mp3" length="6564525" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep69</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep69.jpg"/>
+      <itunes:duration>821</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Episode 68 | Connect the Library, Set the Rules</title>
       <link>https://www.gold-q.com/audio/ai-68-en.mp3</link>
       <description>Episode 68 | Connect the Library, Set the Rules. Xiaose and Marcus discuss four data stores in two days and nearly ninety in half a month: agents now enter business systems, not just talk. Connecting a knowledge base is rule-setting, not wiring. Before an agent speaks, ask what it has read, whose it was, and who answers if it read wrong. Adapted from our column article; dates and product names from Google Cloud release notes.</description>
