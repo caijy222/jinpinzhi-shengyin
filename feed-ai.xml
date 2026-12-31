@@ -17,6 +17,26 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>AI专栏第74期｜回报藏在环境里</title>
+      <description>AI专栏第74期｜回报藏在环境里。小色与阿稳讨论：OpenAI内部96%的智能体用户使用可复用技能库，外部组织只有约30%。同一批模型，回报差出来的部分不在模型里，而在模型周围的环境里——接入智能体是技术能力，围绕智能体组织工作是组织能力。改编自专栏文章《接了智能体不等于组织好了：回报藏在智能体周围的条件里》。</description>
+      <pubDate>Thu, 31 Dec 2026 12:05:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-74.mp3" length="7702509" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep74</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep74.jpg"/>
+      <itunes:duration>16:03</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>AI专栏第73期｜先把被困现金找回来</title>
+      <description>AI专栏第73期｜先把被困现金找回来。小色与阿稳讨论：约百分之八十的人说AI提升了个人生产力，只有百分之三十七的人说AI改善了EBIT。问题不是AI没用，而是枪口指错了地方——对准个人效率，收益分散且难以度量；对准被困在运营里的现金，收益直接进利润表。改编自专栏文章《AI 先帮企业把被困的现金找回来，再谈转型》。</description>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-73.mp3" length="7706541" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep73</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep73.jpg"/>
+      <itunes:duration>16:03</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>AI专栏第72期｜利润卡在接口上</title>
       <description>AI专栏第72期｜利润卡在接口上。小色与阿稳讨论：百分之四十的大型企业已规模化使用AI智能体，只有百分之六报告显著利润影响。问题不在模型不够聪明，而在AI被钉在旧流程上，只加速单个任务，绕过了任务之间的接口。价值不在任务本身，而在任务之间的连接处：先有流程，再有智能体；先有实权，再有小组。改编自专栏文章《AI用了不少，利润没见涨，问题出在接口上》。</description>
       <pubDate>Wed, 30 Dec 2026 12:35:00 +0800</pubDate>

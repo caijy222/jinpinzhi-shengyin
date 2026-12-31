@@ -19,6 +19,30 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Episode 74 | Returns Hide in the Environment</title>
+      <link>https://www.gold-q.com/audio/ai-74-en.mp3</link>
+      <description>Episode 74 | Returns Hide in the Environment. Xiaose and Marcus discuss why ninety-six percent of agent users inside OpenAI use reusable skill libraries, versus only about thirty percent in outside organizations. Same models, different returns: connecting agents is a technical capability, organizing work around agents is an organizational one. Adapted from our column article.</description>
+      <pubDate>Thu, 31 Dec 2026 12:05:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-74-en.mp3" length="6898605" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep74</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep74.jpg"/>
+      <itunes:duration>862</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 73 | Find the Trapped Cash First</title>
+      <link>https://www.gold-q.com/audio/ai-73-en.mp3</link>
+      <description>Episode 73 | Find the Trapped Cash First. Xiaose and Marcus discuss why about eighty percent say AI raised personal productivity, while only thirty-seven percent say AI improved EBIT. The aim is wrong: aim at personal efficiency and gains scatter; aim at cash trapped in operations and the gain lands directly in the profit statement. Adapted from our column article.</description>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-73-en.mp3" length="7037421" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep73</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep73.jpg"/>
+      <itunes:duration>880</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Episode 72 | Profit Stuck at the Interfaces</title>
       <link>https://www.gold-q.com/audio/ai-72-en.mp3</link>
       <description>Episode 72 | Profit Stuck at the Interfaces. Xiaose and Marcus discuss why forty percent of large enterprises use AI agents at scale, yet only six percent report significant profit impact. The problem is not model intelligence; AI has been pinned onto old workflows, accelerating single tasks while bypassing the interfaces between them. Adapted from our column article.</description>
