@@ -19,6 +19,30 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Episode 76 | The Verification Tax</title>
+      <link>https://www.gold-q.com/audio/ai-76-en.mp3</link>
+      <description>Episode 76 | The Verification Tax. Xiaose and Marcus discuss why over half of European workers now use AI, yet fifty-six percent of users say their workload increased. The hidden cost is the verification tax: net gain equals gross saving minus the time spent checking and correcting AI output. Adapted from our column article.</description>
+      <pubDate>Fri, 01 Jan 2027 12:05:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-76-en.mp3" length="6753453" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep76</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep76.jpg"/>
+      <itunes:duration>844</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 75 | Tasks Are Eaten First</title>
+      <link>https://www.gold-q.com/audio/ai-75-en.mp3</link>
+      <description>Episode 75 | Tasks Are Eaten First. Xiaose and Marcus discuss why SaaS will not collapse overnight, but will be eaten away layer by layer: tasks first, then processes, and only finally the system itself. By 2030, up to 20 percent of enterprise application spending faces agent substitution, so defense starts at the task layer. Adapted from our column article.</description>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-75-en.mp3" length="6739821" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep75</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep75.jpg"/>
+      <itunes:duration>842</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Episode 74 | Returns Hide in the Environment</title>
       <link>https://www.gold-q.com/audio/ai-74-en.mp3</link>
       <description>Episode 74 | Returns Hide in the Environment. Xiaose and Marcus discuss why ninety-six percent of agent users inside OpenAI use reusable skill libraries, versus only about thirty percent in outside organizations. Same models, different returns: connecting agents is a technical capability, organizing work around agents is an organizational one. Adapted from our column article.</description>

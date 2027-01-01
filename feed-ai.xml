@@ -17,6 +17,26 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>AI专栏第76期｜越用越忙先算税</title>
+      <description>AI专栏第76期｜越用越忙先算税。小色与阿稳讨论：欧洲一半以上职场人已在用AI，56%的使用者却说工作量增加了。忙不是错觉——检查、纠正AI输出的时间是一笔「核验税」，净收益等于毛节省减核验成本。算清这笔税，才知道AI该怎么用。改编自专栏文章《AI 越用越忙？先算清你的核验税》。</description>
+      <pubDate>Fri, 01 Jan 2027 12:05:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-76.mp3" length="6804333" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep76</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep76.jpg"/>
+      <itunes:duration>14:10</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>AI专栏第75期｜先被吃掉的是任务</title>
+      <description>AI专栏第75期｜先被吃掉的是任务。小色与阿稳讨论：软件即服务不会一夜崩塌，但会被先替代任务、再替代流程、最后替代系统的顺序一层一层吃掉。到2030年高达20%的企业应用支出面临智能体替代，防守要从任务层开始，而不是等到系统层。改编自专栏文章《SaaS不会一夜崩塌，但它会被一层一层吃掉》。</description>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-75.mp3" length="6891693" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-ep75</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep75.jpg"/>
+      <itunes:duration>14:21</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>AI专栏第74期｜回报藏在环境里</title>
       <description>AI专栏第74期｜回报藏在环境里。小色与阿稳讨论：OpenAI内部96%的智能体用户使用可复用技能库，外部组织只有约30%。同一批模型，回报差出来的部分不在模型里，而在模型周围的环境里——接入智能体是技术能力，围绕智能体组织工作是组织能力。改编自专栏文章《接了智能体不等于组织好了：回报藏在智能体周围的条件里》。</description>
       <pubDate>Thu, 31 Dec 2026 12:05:00 +0800</pubDate>
