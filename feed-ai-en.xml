@@ -19,6 +19,30 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Episode 78 | Count Three Ledgers First</title>
+      <link>https://www.gold-q.com/audio/ai-78-en.mp3</link>
+      <description>Episode 78 | Count Three Ledgers First. Xiaose and Marcus discuss the three ledgers to count before investing in AI infrastructure as compute gets scarcer and pricier: power, construction, and payback. The bottleneck is not money but electricity, construction capacity, and local tolerance — capital can be raised, transformers may not arrive. An investment you cannot exit is a bet. Adapted from our column article.</description>
+      <pubDate>Sat, 02 Jan 2027 12:05:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-78-en.mp3" length="6793965" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep78</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep78.jpg"/>
+      <itunes:duration>849</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 77 | Trust Moves Slower Than Use</title>
+      <link>https://www.gold-q.com/audio/ai-77-en.mp3</link>
+      <description>Episode 77 | Trust Moves Slower Than Use. Xiaose and Marcus discuss why twenty-four percent of US consumers already use generative AI regularly, while sixty percent believe its risks outweigh its benefits. Millennials adopted first; brands have not caught up. Use is not trust, and trust means entrusting: delegation works only when people can verify, hold someone accountable, and revoke permission. Adapted from our column article, citing Gartner and Accenture survey figures.</description>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 +0800</pubDate>
+      <enclosure url="https://www.gold-q.com/audio/ai-77-en.mp3" length="7037997" type="audio/mpeg"/>
+      <guid isPermaLink="false">jinpinzhi-ai-column-en-ep77</guid>
+      <itunes:image href="https://www.gold-q.com/assets/voice/rss/ai-ep77.jpg"/>
+      <itunes:duration>880</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Episode 76 | The Verification Tax</title>
       <link>https://www.gold-q.com/audio/ai-76-en.mp3</link>
       <description>Episode 76 | The Verification Tax. Xiaose and Marcus discuss why over half of European workers now use AI, yet fifty-six percent of users say their workload increased. The hidden cost is the verification tax: net gain equals gross saving minus the time spent checking and correcting AI output. Adapted from our column article.</description>
